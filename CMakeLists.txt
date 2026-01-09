@@ -1,0 +1,8 @@
+# ESP-IDF Project CMakeLists.txt
+cmake_minimum_required(VERSION 3.16)
+
+# Đặt tên project và include ESP-IDF build system
+set(EXTRA_COMPONENT_DIRS components)
+include($ENV{IDF_PATH}/tools/cmake/project.cmake)
+
+project(esp32_protocol_benchmark)

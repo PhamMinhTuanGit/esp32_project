@@ -1,0 +1,23 @@
+# Python Requirements for ESP32 Protocol Benchmarking Scripts
+# Install with: pip install -r requirements.txt
+
+# MQTT Client Library
+paho-mqtt>=1.6.1
+
+# CoAP Client/Server Library
+aiocoap>=0.4.5
+
+# Data Analysis and Visualization
+pandas>=1.5.0
+numpy>=1.23.0
+matplotlib>=3.6.0
+
+# Serial Communication (for test_runner.py)
+pyserial>=3.5
+
+# Optional: Packet Analysis (if using analyze_results.py with pcap files)
+# pyshark>=0.5.3  # Uncomment if needed
+
+# Optional: Report Generation
+# jinja2>=3.1.0   # Uncomment for HTML report generation
+# openpyxl>=3.1.0 # Uncomment for Excel export

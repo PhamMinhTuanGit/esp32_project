@@ -1,0 +1,11 @@
+idf_component_register(
+    SRCS
+        "coap_wrapper.c"
+    INCLUDE_DIRS
+        "include"
+    PRIV_REQUIRES
+        log
+        lwip
+        coap
+        esp_event
+)
